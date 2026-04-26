@@ -1,0 +1,8 @@
+{
+  "name": "Chronos Mirror",
+  "description": "Transform your face into a historical figure from Ancient Rome to the 1960s using advanced AI.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
